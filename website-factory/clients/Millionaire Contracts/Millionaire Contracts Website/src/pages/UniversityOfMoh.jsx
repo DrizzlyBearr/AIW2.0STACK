@@ -192,6 +192,26 @@ export default function UniversityOfMoh() {
           <p className="font-body text-gray-400 mb-10 max-w-2xl">
             From messages students sent us. Their results came from their work, and yours will depend on yours
           </p>
+          <div className="grid md:grid-cols-[minmax(0,320px)_1fr] gap-8 items-center rounded-2xl bg-white/5 border border-white/10 p-6 mb-8">
+            <video
+              src="/media/moh/miense-testimonial.mp4"
+              poster="/media/moh/miense-testimonial.jpg"
+              controls
+              playsInline
+              preload="none"
+              className="w-full max-w-[320px] mx-auto rounded-xl bg-black aspect-[9/16] object-cover"
+            />
+            <div>
+              <p className="font-headline text-lg font-black text-mc-gold">Miense, in his own words</p>
+              <p className="font-body text-sm text-gray-400 mb-5">Four minutes on the training, the coaching and where it has taken him</p>
+              <div className="space-y-4">
+                <p className="font-body text-gray-100 text-lg leading-relaxed">&ldquo;It&apos;s not a get rich quick scheme. It&apos;s more equipping you with the skills for you to be able to take care of yourself for life&rdquo;</p>
+                <p className="font-body text-gray-100 leading-relaxed">&ldquo;We did get started very quickly. Got thrown into the deep end, learnt how to swim, and I&apos;m happy about that&rdquo;</p>
+                <p className="font-body text-gray-100 leading-relaxed">&ldquo;Since we started, end of 2024, I have generated, I want to say, six to seven hundred thousand rands&rdquo;</p>
+                <p className="font-body text-gray-100 leading-relaxed">&ldquo;Within a year I had moved out of my parents&apos; house&rdquo;</p>
+              </div>
+            </div>
+          </div>
           <div className="grid md:grid-cols-2 gap-6">
             {results.map((r) => (
               <div key={r.name} className="rounded-2xl bg-white/5 border border-white/10 p-6">
