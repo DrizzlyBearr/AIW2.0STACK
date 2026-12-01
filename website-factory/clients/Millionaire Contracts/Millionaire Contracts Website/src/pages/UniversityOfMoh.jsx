@@ -6,7 +6,7 @@ import MohApplyForm from '../components/MohApplyForm'
 // University of Moh' by Millionaire Contracts (Kat, 27 November 2026): paid
 // sales training for people who want to earn as appointment setters or
 // closers. The course itself lives in Command's academy (modules 1 to 10, the
-// role-play packs and the Upwork module). No income promises anywhere on the
+// role-play packs and the module on finding contracts). No income promises anywhere on the
 // page: real results go in once students agree to be named.
 
 const tracks = [
@@ -37,7 +37,7 @@ const tracks = [
 const steps = [
   ['Learn', 'One-on-one sessions through the modules for your track. Each module has a short test, so you know you have it before you move on.'],
   ['Practise', 'Role-plays of 1 to 2 hours: real scenarios, a partner playing the prospect, and a scoring sheet. This is where it sticks.'],
-  ['Find your first contract', 'Every track ends with Upwork: your profile, the right jobs, proposals that get replies, and your first client call.'],
+  ['Find your first contract', 'Every track ends with finding contracts: where companies post this work, how to stand out, proposals that get replies, and your first client call.'],
   ['Get prepped for it', 'When you land a contract, we prep you for it personally: their offer, your script, and your first calls.'],
   ['Keep growing', 'Mentorship and the University of Moh\' network, with group sessions as more people reach the same level.'],
 ]
@@ -102,10 +102,10 @@ const forYou = [
 
 const faqs = [
   ['Do I need sales experience?', 'No. The setter track starts from the beginning. If you have sold before, the closer track or the full journey may suit you better, and we will tell you honestly which fits when we talk.'],
-  ['Will I definitely get a contract or earn money?', 'No one can promise that, and we won\'t. We train you, practise with you, show you exactly how to find contracts on Upwork and prep you when one lands. What you earn depends on the work you put in.'],
+  ['Will I definitely get a contract or earn money?', 'No one can promise that, and we won\'t. We train you, practise with you, show you exactly how to find contracts and prep you when one lands. What you earn depends on the work you put in.'],
   ['Can I pay in instalments?', 'Yes. Payment plans are available on every track. Just ask when we talk and we will work out one that suits you.'],
   ['What if it is not for me?', 'You get a full refund if nothing has been set up yet. Once you start module 1 a partial refund applies, and after module 3 there is no refund.'],
-  ['Do I need to buy anything else?', 'Upwork charges for "connects" to send proposals. Set aside a small budget for them from day one, and we will show you how to spend it well.'],
+  ['Do I need to buy anything else?', 'Some of the places where companies post contracts charge a small fee to apply. Set aside a little budget for that from day one, and we will show you how to spend it well.'],
   ['Where does the training happen?', 'Online, one on one, with the course inside our platform, Command, so your modules, tests and role-play scores are all in one place.'],
 ]
 
@@ -113,7 +113,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'Course',
   name: "University of Moh'",
-  description: 'One-on-one sales training for appointment setters and closers, with role-plays, and a module on finding your first contract on Upwork.',
+  description: 'One-on-one sales training for appointment setters and closers, with role-plays, and a module on finding your first contract.',
   provider: { '@type': 'Organization', name: 'Millionaire Contracts', url: 'https://www.millionairecontracts.com' },
   offers: [
     { '@type': 'Offer', name: 'Appointment setter', price: '5000', priceCurrency: 'ZAR' },
@@ -127,7 +127,7 @@ export default function UniversityOfMoh() {
     <div className="min-h-screen flex flex-col">
       <SEOMeta
         title="University of Moh': sales training for setters and closers"
-        description="One-on-one sales training from Millionaire Contracts. Learn appointment setting or closing, practise in role-plays, and learn how to find your first contract on Upwork."
+        description="One-on-one sales training from Millionaire Contracts. Learn appointment setting or closing, practise in role-plays, and learn how to find your first contract."
         path="/university-of-moh"
         schema={schema}
       />
@@ -143,7 +143,7 @@ export default function UniversityOfMoh() {
               University of <span className="text-mc-gold">Moh&apos;</span>
             </h1>
             <p className="font-body text-gray-200 text-xl leading-relaxed mb-4">
-              Learn to sell for a living. We train you one on one as an appointment setter or a closer, then show you how to find paid contracts on Upwork
+              Learn to sell for a living. We train you one on one as an appointment setter or a closer, then show you how to find paid contracts
             </p>
             <p className="font-body text-gray-400 text-lg leading-relaxed mb-8">
               The same training we use for the people who sell for us, now open to anyone ready to put in the work
@@ -174,7 +174,7 @@ export default function UniversityOfMoh() {
                   {t.modules.map((m) => (
                     <li key={m} className="flex gap-2 font-body text-sm text-gray-600"><span className="text-mc-gold font-bold">✓</span>{m}</li>
                   ))}
-                  <li className="flex gap-2 font-body text-sm text-gray-600"><span className="text-mc-gold font-bold">✓</span>Upwork: finding your first contract</li>
+                  <li className="flex gap-2 font-body text-sm text-gray-600"><span className="text-mc-gold font-bold">✓</span>Finding your first contract</li>
                 </ul>
               </div>
             ))}
