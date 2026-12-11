@@ -212,6 +212,25 @@ export default function UniversityOfMoh() {
               </div>
             </div>
           </div>
+          <div className="grid md:grid-cols-[minmax(0,320px)_1fr] gap-8 items-center rounded-2xl bg-white/5 border border-white/10 p-6 mb-8">
+            <video
+              src="/media/moh/busi-testimonial-short.mp4"
+              poster="/media/moh/busi-testimonial.jpg"
+              controls
+              playsInline
+              preload="none"
+              className="w-full max-w-[320px] mx-auto rounded-xl bg-black aspect-[9/16] object-cover"
+            />
+            <div>
+              <p className="font-headline text-lg font-black text-mc-gold">Busi, in her own words</p>
+              <p className="font-body text-sm text-gray-400 mb-5">On the training sessions, and what she still uses today</p>
+              <div className="space-y-4">
+                <p className="font-body text-gray-100 text-lg leading-relaxed">&ldquo;Those training sessions taught me the most invaluable skills that I still make use of today&rdquo;</p>
+                <p className="font-body text-gray-100 leading-relaxed">&ldquo;He helped me with discovery, objection handling, the whole sales process&rdquo;</p>
+                <p className="font-body text-gray-100 leading-relaxed">&ldquo;I recommend him to anyone who is looking to start their sales career and is looking for guidance and mentorship&rdquo;</p>
+              </div>
+            </div>
+          </div>
           <div className="grid md:grid-cols-2 gap-6">
             {results.map((r) => (
               <div key={r.name} className="rounded-2xl bg-white/5 border border-white/10 p-6">
