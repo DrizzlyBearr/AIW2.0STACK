@@ -173,6 +173,39 @@ export default function UniversityOfMohApply() {
         </div>
       </section>
 
+      <section className="bg-mc-dark py-20 px-6">
+        <div className="max-w-screen-lg mx-auto">
+          <span className="section-label mb-3 block">Past students</span>
+          <h2 className="font-headline text-3xl md:text-4xl font-black text-white leading-tight mb-3">
+            Hear from past students
+          </h2>
+          <p className="font-body text-gray-400 mb-10 max-w-2xl">
+            Two people who trained with us, talking about the training in their own words
+          </p>
+          <div className="grid md:grid-cols-2 gap-8">
+            {[
+              ['/media/moh/miense-training.mp4', '/media/moh/miense-testimonial.jpg', 'Miense'],
+              ['/media/moh/busi-testimonial-short.mp4', '/media/moh/busi-testimonial.jpg', 'Busi'],
+            ].map(([src, poster, name]) => (
+              <div key={name} className="rounded-2xl bg-white/5 border border-white/10 p-5">
+                <video
+                  src={src}
+                  poster={poster}
+                  controls
+                  playsInline
+                  preload="none"
+                  className="w-full max-w-[320px] mx-auto rounded-xl bg-black aspect-[9/16] object-cover"
+                />
+                <p className="font-headline font-bold text-mc-gold text-center mt-4">{name}</p>
+              </div>
+            ))}
+          </div>
+          <p className="font-body text-sm text-gray-400 mt-8 border-l-2 border-mc-gold pl-3 max-w-2xl">
+            Each student&apos;s experience is their own, and yours will depend on the work you put in. No guarantee of employment or income
+          </p>
+        </div>
+      </section>
+
       <section className="bg-mc-cream py-20 px-6">
         <div className="max-w-screen-lg mx-auto">
           <span className="section-label mb-3 block">Choose your track</span>
